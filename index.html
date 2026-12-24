@@ -30,7 +30,7 @@ h2{font-size:19px;margin:0}.sec-head button{background:none;border:0;color:var(-
 .tag-round{background:var(--text);color:var(--bg);border:1.5px solid var(--text)}
 .tag-amount{background:var(--chip);color:var(--text);border:1.5px solid var(--text)}
 .meta{font-size:13px;color:var(--muted);margin:4px 0}
-.body{margin:6px 0}.detail{margin:6px 0}.detail b{color:var(--accent)}
+.body{margin:6px 0}.detail{margin:6px 0}.detail b{color:var(--accent)}.investors b{color:#d92d20;font-weight:700}
 .src{font-size:13px;color:var(--muted)}.src a{color:var(--accent);text-decoration:none;word-break:break-all}
 .more{background:none;border:0;color:var(--accent);cursor:pointer;padding:0;font-size:14px}
 .clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -62,12 +62,13 @@ function card(it,sec){
  if(it.institution)h+=`<span class="tag">${esc(it.institution)}</span>`;
  if(it.meta)h+=`<span class="tag">${esc(it.meta)}</span>`;
  const bodyText=it.body||'';
- const investorsText=sec==='financing'&&it.investors?`投资方：${it.investors}`:'';
- const long=(bodyText.length+investorsText.length+(it.detail||'').length)>260;
+ const investorsText=sec==='financing'&&it.investors?it.investors:'';
+ const detailText=sec==='financing'?'':(it.detail||'');
+ const long=(bodyText.length+investorsText.length+detailText.length)>260;
  h+=`<div class="longtext${long?' clamp':''}">`;
  if(bodyText)h+=`<p class="body">${esc(bodyText)}</p>`;
- if(investorsText)h+=`<p class="body">${esc(investorsText)}</p>`;
- if(it.detail)h+=`<p class="detail"><b>${esc(it.detailLabel||'详情')}：</b>${esc(it.detail)}</p>`;
+ if(investorsText)h+=`<p class="body investors"><b>投资方：</b>${esc(investorsText)}</p>`;
+ if(detailText)h+=`<p class="detail"><b>${esc(it.detailLabel||'详情')}：</b>${esc(detailText)}</p>`;
  h+='</div>';
  if(long)h+=`<button class="more" onclick="toggleLong(this)">展开全文</button>`;
  if(it.sourceUrl||it.sourceName)h+=`<div class="src">${esc(it.sourceName||'')} ${esc(it.sourceDate||'')} ${it.sourceUrl?`<a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener">原文</a>`:''}</div>`;
