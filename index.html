@@ -52,16 +52,16 @@ let issues=[],cur=0,filter='全部';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function card(it,sec){
  let h=`<article class="card" data-sector="${esc(it.sector||'')}"><h3>${esc(it.title)}</h3>`;
- if(it.sector)h+=`<span class="tag">${esc(it.sector)}</span>`;
+ if(sec==='financing'){
+   const tag=[it.round,it.amount].filter(Boolean).join(' · ');
+   if(tag)h+=`<span class="tag">${esc(tag)}</span>`;
+ }else if(it.sector)h+=`<span class="tag">${esc(it.sector)}</span>`;
  if(it.institution)h+=`<span class="tag">${esc(it.institution)}</span>`;
  if(it.meta)h+=`<span class="tag">${esc(it.meta)}</span>`;
- if(sec==='financing'){
-   const rows=[['轮次',it.round],['金额',it.amount],['投资方',it.investors]].filter(r=>r[1]);
-   if(rows.length)h+=`<div class="meta">${rows.map(r=>`<b>${r[0]}</b> ${esc(r[1])}`).join(' · ')}</div>`;
- }
- const long=((it.body||'').length+(it.detail||'').length)>260;
+ const bodyText=sec==='financing'?(it.investors?`投资方：${it.investors}`:''):(it.body||'');
+ const long=(bodyText.length+(it.detail||'').length)>260;
  h+=`<div class="longtext${long?' clamp':''}">`;
- if(it.body)h+=`<p class="body">${esc(it.body)}</p>`;
+ if(bodyText)h+=`<p class="body">${esc(bodyText)}</p>`;
  if(it.detail)h+=`<p class="detail"><b>${esc(it.detailLabel||'详情')}：</b>${esc(it.detail)}</p>`;
  h+='</div>';
  if(long)h+=`<button class="more" onclick="toggleLong(this)">展开全文</button>`;
