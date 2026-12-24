@@ -26,6 +26,9 @@ h2{font-size:19px;margin:0}.sec-head button{background:none;border:0;color:var(-
 .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin:12px 0}
 .card h3{font-size:16px;margin:0 0 6px;line-height:1.5}
 .tag{display:inline-block;font-size:12px;background:var(--chip);border-radius:6px;padding:1px 8px;margin-right:6px;color:var(--muted)}
+.tag-round,.tag-amount{display:inline-block;font-size:14px;font-weight:700;border-radius:999px;padding:3px 12px;margin:2px 8px 6px 0;line-height:1.5;vertical-align:middle}
+.tag-round{background:var(--text);color:var(--bg);border:1.5px solid var(--text)}
+.tag-amount{background:var(--chip);color:var(--text);border:1.5px solid var(--text)}
 .meta{font-size:13px;color:var(--muted);margin:4px 0}
 .body{margin:6px 0}.detail{margin:6px 0}.detail b{color:var(--accent)}
 .src{font-size:13px;color:var(--muted)}.src a{color:var(--accent);text-decoration:none;word-break:break-all}
@@ -53,8 +56,8 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 function card(it,sec){
  let h=`<article class="card" data-sector="${esc(it.sector||'')}"><h3>${esc(it.title)}</h3>`;
  if(sec==='financing'){
-   const tag=[it.round,it.amount].filter(Boolean).join(' · ');
-   if(tag)h+=`<span class="tag">${esc(tag)}</span>`;
+   if(it.round)h+=`<span class="tag-round">${esc(it.round)}</span>`;
+   if(it.amount)h+=`<span class="tag-amount">${esc(it.amount)}</span>`;
  }else if(it.sector)h+=`<span class="tag">${esc(it.sector)}</span>`;
  if(it.institution)h+=`<span class="tag">${esc(it.institution)}</span>`;
  if(it.meta)h+=`<span class="tag">${esc(it.meta)}</span>`;
