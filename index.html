@@ -58,10 +58,12 @@ function card(it,sec){
  }else if(it.sector)h+=`<span class="tag">${esc(it.sector)}</span>`;
  if(it.institution)h+=`<span class="tag">${esc(it.institution)}</span>`;
  if(it.meta)h+=`<span class="tag">${esc(it.meta)}</span>`;
- const bodyText=sec==='financing'?(it.investors?`投资方：${it.investors}`:''):(it.body||'');
- const long=(bodyText.length+(it.detail||'').length)>260;
+ const bodyText=it.body||'';
+ const investorsText=sec==='financing'&&it.investors?`投资方：${it.investors}`:'';
+ const long=(bodyText.length+investorsText.length+(it.detail||'').length)>260;
  h+=`<div class="longtext${long?' clamp':''}">`;
  if(bodyText)h+=`<p class="body">${esc(bodyText)}</p>`;
+ if(investorsText)h+=`<p class="body">${esc(investorsText)}</p>`;
  if(it.detail)h+=`<p class="detail"><b>${esc(it.detailLabel||'详情')}：</b>${esc(it.detail)}</p>`;
  h+='</div>';
  if(long)h+=`<button class="more" onclick="toggleLong(this)">展开全文</button>`;
