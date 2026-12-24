@@ -33,6 +33,9 @@ h2{font-size:19px;margin:0}.sec-head button{background:none;border:0;color:var(-
 .clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .signal{background:var(--surface);border-left:4px solid var(--accent);border-radius:8px;padding:14px 16px;margin:12px 0}
 .empty{color:var(--muted);padding:12px 0}.note{color:var(--muted);font-size:13px}
+.group-head{display:flex;align-items:baseline;gap:8px;margin:20px 0 4px;padding:8px 12px;background:var(--chip);border-radius:8px}
+.group-head h3{font-size:15px;margin:0}.group-head .cnt{color:var(--muted);font-size:13px}
+.group-head .bar{flex:1}
 </style></head><body><div class="wrap">
 <header><div><h1>VC 赛道每日简报</h1><div class="sub" id="dateLine">加载中…</div></div>
 <button id="archiveBtn">往期</button></header>
@@ -75,7 +78,17 @@ function render(){
   if(key==='signal'){h+=issue.signal?`<div class="signal">${esc(issue.signal)}</div>`:'<div class="empty">暂无</div>';}
   else{
    let items=(issue[key]||[]).filter(it=>filter==='全部'||!it.sector||it.sector===filter);
-   h+=items.length?items.map(it=>card(it,key)).join(''):'<div class="empty">本赛道今日无条目</div>';
+   if(!items.length)h+='<div class="empty">本赛道今日无条目</div>';
+   else{
+    const order=SECTORS.slice(1);
+    const groups={};items.forEach(it=>{const s=it.sector||'综合观点';(groups[s]=groups[s]||[]).push(it);});
+    const keys=[...order.filter(s=>groups[s]),...Object.keys(groups).filter(s=>!order.includes(s))];
+    // 时事/融资/要点/论文按赛道分组；观点无赛道时归入综合观点组
+    for(const s of keys){
+     h+=`<div class="group" data-group="${esc(s)}"><div class="group-head"><h3>${esc(s)}</h3><span class="cnt">${groups[s].length} 条</span></div>`;
+     h+=groups[s].map(it=>card(it,key)).join('')+'</div>';
+    }
+   }
   }
   h+='</div></section>';
  }
