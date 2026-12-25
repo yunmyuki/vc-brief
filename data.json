@@ -1,6 +1,433 @@
 {
   "issues": [
     {
+      "coverageNote": "信源六项：国内媒体✓、海外媒体✓、公众号✓（服务器we-mp-rss tier1八个账号低频分批抓取，24小时内）、论文✓、播客/观点✓；X聚合✗——云端浏览器打开x.com被403拦截（登录态在手机浏览器，定时任务无法使用），公开搜索仅得二手转述，未冒充原帖收录。元宝白名单搜索同因登录态不在本环境未跑，公众号以RSS为准。圣诞假期海外融资稀少，12-25上午国内暂无新披露，本期以12-24披露为主、12-23项注明日期；与昨日简报对照去重。国内AI gaming、AI4S本窗无新早期融资，明说不凑数。",
+      "date": "2026-12-25",
+      "financing": [
+        {
+          "amount": "近亿元",
+          "body": "监测大模型神经元防Agent失控：探针读隐藏层状态、异常操作前预警拦截，已交付试用版（一体机/API）。",
+          "detail": "2026年6月成立，清华网络研究院邱寒团队+南洋理工背景",
+          "detailLabel": "团队",
+          "investors": "北京顺禧基金、达晨财智领投，新奥资本、水木创投等跟投",
+          "round": "天使轮",
+          "sector": "AI 网安",
+          "sourceDate": "2026-12-24",
+          "sourceName": "暗涌Waves（钜亨网转引）",
+          "sourceUrl": "https://news.cnyes.com/news/id/6703933",
+          "title": "硅基守望天使轮"
+        },
+        {
+          "amount": "数千万元",
+          "body": "硬件中立量子算力基础设施：量子编译/自动化校准/算力路由/量超融合+自进化AI研发管线，新一轮已在推进。",
+          "detail": "2026年6月成立，梁之鼎、张哲慜",
+          "detailLabel": "团队",
+          "investors": "顺为资本领投，中科创星、钟鼎资本、浦东创投跟投",
+          "round": "天使轮",
+          "sector": "AI infra",
+          "sourceDate": "2026-12-24",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573649.shtml",
+          "title": "通源量智天使轮"
+        },
+        {
+          "amount": "$7M",
+          "body": "实时AI agent全栈基础设施，自研GPU kernel与推理引擎至agent harness，首个产品开源模型语音agent Ava，称对话成本2.50美元/小时。",
+          "detail": "佐治亚理工Systems for AI Lab分拆",
+          "detailLabel": "团队",
+          "investors": "Air Street Capital领投，天使含Mark Saroufim等",
+          "round": "Seed",
+          "sector": "AI infra",
+          "sourceDate": "2026-12-23",
+          "sourceName": "Air Street Capital",
+          "sourceUrl": "https://press.airstreet.com/p/our-investment-in-avartha",
+          "title": "Avartha inception/seed轮"
+        },
+        {
+          "amount": "股权+债权合计超6000万元",
+          "body": "室内外一体化配送机器人，已进淘宝闪购/顺丰同城/拼多多供应商体系，2026年营收约9000万元、2027年已中标近3亿元。",
+          "detail": "含债权，非纯股权",
+          "detailLabel": "注意",
+          "investors": "中汇金资本",
+          "round": "Pre-A轮",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-24",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573653.shtml",
+          "title": "行之途Pre-A轮"
+        },
+        {
+          "amount": "累计数千万元",
+          "body": "三维衍射光计算芯片，首款光电融合模组DOME-1面向AI数据中心推理矩阵计算，已获千万元级产品意向订单，拟启动天使+轮。",
+          "detail": "DOME-1光电融合模组",
+          "detailLabel": "产品",
+          "investors": "中科创星、浦东创投、华睿",
+          "round": "两轮（轮次未明示）",
+          "sector": "AI infra",
+          "sourceDate": "2026-12-24",
+          "sourceName": "21ic电子网",
+          "sourceUrl": "https://www.21ic.com/a/1019917.html",
+          "title": "曜智光科两轮融资并发布DOME-1"
+        },
+        {
+          "amount": "金额未披露，估值超35亿美元",
+          "body": "资金用于具身基础模型研发、国产算力具身训练管线及高端装备/算力基础设施规模化落地。",
+          "detail": "产业资本深化绑定具身头部",
+          "detailLabel": "信号",
+          "investors": "宁德时代溥泉资本持续加码，多家机构跟进",
+          "round": "新一轮（轮次未披露）",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-24",
+          "sourceName": "澎湃新闻（转引）",
+          "sourceUrl": "https://zerospinhk.com/articles/2026122400256-paper",
+          "title": "苏度科技新一轮融资"
+        },
+        {
+          "amount": "数千万元",
+          "body": "水域具身智能/无人船，从内河冲刺海洋，资金用于开放水域自主作业、真实水域数据闭环与物理AI仿真训练平台。",
+          "detail": "水域自主作业",
+          "detailLabel": "场景",
+          "investors": "泥藕资本领投",
+          "round": "A+轮",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-24",
+          "sourceName": "新浪财经",
+          "sourceUrl": "https://finance.sina.cn/tech/2026-12-24/detail-inkfffwm7059535.d.html?vt=4",
+          "title": "海舶无人船A+轮"
+        },
+        {
+          "amount": "€6.7M",
+          "body": "意大利仿生手公司将Adam's Hand Plus适配机械臂与人形机器人，正与多家欧洲人形厂商技术评估、计划在Faro工厂做精密抓取试点。",
+          "detail": "SAFE可转债，非定价股权轮",
+          "detailLabel": "注意",
+          "investors": "CDP Venture Capital、Simest、Sefea Impact等老股东跟投，Eureka! Venture SGR等新进",
+          "round": "Series A（SAFE可转债）",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-23",
+          "sourceName": "EU-Startups",
+          "sourceUrl": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+          "title": "BionIT Labs Series A框架SAFE"
+        },
+        {
+          "amount": "合计300亿韩元（约$22.8M）",
+          "body": "韩国制造/物流整线自动化黑灯工厂，拟把单臂经验扩展到双臂与工业人形量产产线；新增100亿韩元为可转债+可转优先股，计划2027-01-08缴款。",
+          "detail": "含可转债，新增部分尚未到账",
+          "detailLabel": "注意",
+          "investors": "Atinum Investment、Korea Investment Partners、K2 Investment Partners",
+          "round": "未披露轮次",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-24",
+          "sourceName": "WOWTALE",
+          "sourceUrl": "https://en.wowtale.net/2026/12/24/236658/",
+          "title": "CMES Robotics两笔融资合计300亿韩元"
+        },
+        {
+          "amount": "近亿元",
+          "body": "金刚石NV色心固态量子传感，面向电力电流传感与芯片检测扩产（量子传感，infra相邻）。",
+          "detail": "量子传感而非量子计算",
+          "detailLabel": "定位",
+          "investors": "深创投、国创粤港澳基金、川创投、华工科技、清科控股联合",
+          "round": "A轮",
+          "sector": "AI infra",
+          "sourceDate": "2026-12-24",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573616.shtml",
+          "title": "国盛量子A轮"
+        },
+        {
+          "amount": "合计111亿日元（约$68M），本交割约70亿日元",
+          "body": "铜纳米材料+喷墨打印做PCB深窄过孔，降低AI服务器芯片间传输损耗，设备DK100已量产；退出柔性电路板业务全面转向AI服务器硬件。",
+          "detail": "约27亿日元为未来投资承诺，非即时到账",
+          "detailLabel": "注意",
+          "investors": "GLOBIS Capital Partners领投，Real Tech Fund参与",
+          "round": "Series F",
+          "sector": "AI infra",
+          "sourceDate": "2026-12-24",
+          "sourceName": "Dealroom News",
+          "sourceUrl": "https://dealroom.co/news/184635-elephantech-raises-68m-series-f-extension-for-ai-server-push/",
+          "title": "Elephantech Series F第二交割"
+        },
+        {
+          "amount": "2亿元",
+          "body": "AI+生物制造：新物质发现+功效预测+合成通路设计全链路AI，湖州二期工厂2027年9月投产。本窗国内AI4S无天使/种子新单，此为窗口边缘项。",
+          "detail": "12-23披露，昨日未收故补入并注明",
+          "detailLabel": "日期",
+          "investors": "浙江省科风投、浙创投、国科投资",
+          "round": "C轮",
+          "sector": "AI4S",
+          "sourceDate": "2026-12-23",
+          "sourceName": "科创板日报（转引）",
+          "sourceUrl": "https://www.52solution.com/news/80064107/",
+          "title": "未名拾光C轮战略融资（12-23披露）"
+        },
+        {
+          "amount": "未披露",
+          "body": "AI+大数据数智营销商，合作AI应用、数据安全、算力调度与AI+安全体系并推进Pre-IPO；属网安相邻而非纯AI网安，降级收录。",
+          "detail": "营销科技为主，安全为合作方向",
+          "detailLabel": "定位",
+          "investors": "元起资本旗下苏州元起鸿成",
+          "round": "战略投资",
+          "sector": "AI 网安",
+          "sourceDate": "2026-12-24",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573621.shtml",
+          "title": "众联世纪战略融资（网安相邻）"
+        }
+      ],
+      "highlights": [
+        {
+          "body": "2026年6月成立，清华网络研究院邱寒团队，走可解释性路线用探针读隐藏层神经元状态，在Agent泄密/异常操作前预警拦截，称检出率提至99%以上。继白泽驭智后，国内Agent安全天使轮再现大额早期单。",
+          "sector": "AI 网安",
+          "sourceDate": "2026-12-24",
+          "sourceName": "暗涌Waves（钜亨网转引）",
+          "sourceUrl": "https://news.cnyes.com/news/id/6703933",
+          "title": "硅基守望近亿元天使轮：读大模型神经元防Agent失控"
+        },
+        {
+          "body": "金额未披露，资金用于具身基础模型、国产算力训练管线与高端装备/算力基础设施落地；产业资本与具身头部绑定加深。",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-24",
+          "sourceName": "澎湃新闻（转引）",
+          "sourceUrl": "https://zerospinhk.com/articles/2026122400256-paper",
+          "title": "苏度科技新一轮融资估值超35亿美元，宁德溥泉持续加码"
+        },
+        {
+          "body": "上线约16个月的AI驱动叙事游戏永久关停并开放退款，无固定对话树、实时AI生成对话为核心卖点。AI NPC/叙事游戏商业化再遭标志性挫折。",
+          "sector": "AI gaming",
+          "sourceDate": "2026-12-24",
+          "sourceName": "游戏陀螺",
+          "sourceUrl": "https://www.youxituoluo.com/535175.html",
+          "title": "蔡浩宇Anuttacon《星之低语》12-24正式停服"
+        },
+        {
+          "body": "顺为领投，2026年6月成立，做量子编译/自动化校准/算力路由/量超融合，新一轮已在推进。算力基础设施的早期下注从GPU外溢到量子与光计算。",
+          "sector": "AI infra",
+          "sourceDate": "2026-12-24",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573649.shtml",
+          "title": "通源量智数千万元天使轮：硬件中立的量子算力基础设施"
+        },
+        {
+          "body": "机器之心12-24公众号：RoboDojo五维综合评测（跨场景泛化/精细操作/长程任务/过程记忆/开放任务）中开源DeepSeek方案反超闭源GPT-6 Astra，harness编排层价值再被验证。",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-24",
+          "sourceName": "机器之心（公众号）",
+          "sourceUrl": "https://mp.weixin.qq.com/s/IJSoNEryIm0OqLP2uBkadQ",
+          "title": "国产具身Harness：DeepSeek仿真成绩反超GPT-6 Astra（公众号）"
+        }
+      ],
+      "papers": [
+        {
+          "body": "UIUC/Stanford/Amazon FAR：coding agent写50Hz全身运动程序、物理验证器HERO-S执行诊断，不更新权重。1856个仿真场景单组解决98.4%，真机53/60成功。VC观点：把数据采集转成可编辑代码+验证器，壁垒在验证器与技能库而非VLA本身，盯真机泛化与延迟。",
+          "meta": "预印本，未经同行评审，作者自报",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-21",
+          "sourceName": "arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2612.35514v1",
+          "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots"
+        },
+        {
+          "body": "三系统（推理/技能库/实时控制）+双环递归自改进，RoboDojo成功率60%→90%、token降58.6%。VC观点：与SIMON同周指向harness/编排层成具身差异化与降本关键，纯端到端VLA叙事受压；降幅基线需看全文防自报口径。",
+          "meta": "预印本12-21修订版，未经同行评审",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-21",
+          "sourceName": "arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2612.18668v4",
+          "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot"
+        },
+        {
+          "body": "身份认证与任务级授权分离、模型外强制执行，即时策略合成把常设授权收窄到当前任务并形式化验证。AgentDojo注入攻击成功率降至近零，代价单集时长放大5.6倍。VC观点：Agent安全从检测注入转向授权最小化，是IAM for agents式架构机会；延迟是商业化硬伤。",
+          "meta": "预印本，未经同行评审",
+          "sector": "AI 网安",
+          "sourceDate": "2026-12-22",
+          "sourceName": "arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2612.36688v1",
+          "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents"
+        },
+        {
+          "body": "指出单agent信息流控制在多agent间失效、注入可感染传播；MASIF用全局污染追踪+信任分级通信，新基准攻击成功率≤0.6%。VC观点：agent间信任边界将成企业采购合规项，机会在编排框架默认安全层而非独立检测工具。",
+          "meta": "已被SaTML 2027接收",
+          "sector": "AI 网安",
+          "sourceDate": "2026-12-22",
+          "sourceName": "arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2612.37946v1",
+          "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems"
+        },
+        {
+          "body": "清华：无界显式Global Voxel Map作唯一跨帧状态接口，确定性存储管空间寻址与编辑，三神经算子分工扩展/演化/渲染。长程重访LPIPS降76%–81%，编辑保留100%。VC观点：世界模型从视频记忆转向显式3D状态，直击生成式游戏持久性/可编辑性；验证在体素沙盒，离写实可玩还有渲染与算力两坎。",
+          "meta": "预印本，未经同行评审",
+          "sector": "AI gaming",
+          "sourceDate": "2026-12-22",
+          "sourceName": "arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2612.37697v1",
+          "title": "VoxWM: A Self-Evolving Voxel World Model"
+        },
+        {
+          "body": "UT Austin+ByteDance：机架级GPU多模型时空共享，引擎毫秒级迁移可抢占，8卡服务32模型SLO达成96.16%优于基线87.77%。VC观点：多模型目录下服务密度即毛利，机架级硬件催生新serving栈；字节自研说明大厂已下场，创业机会在中立云/私有部署调度层。",
+          "meta": "预印本，未经同行评审",
+          "sector": "AI infra",
+          "sourceDate": "2026-12-20",
+          "sourceName": "arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2612.32713v1",
+          "title": "RackRelay: Dynamic, High-Density Multi-LLM Serving on Rack-Scale GPUs"
+        },
+        {
+          "body": "工作流结构、模型选择与服务负载联合自适应，离线学经验在线轻适配；质量不低于最强基线、完成时间最高低2.5倍，商用API成本最高低2.1倍。VC观点：Agent降本从选便宜模型升级为工作流×容量联合调度，可直接卖ROI，壁垒在经验数据飞轮。",
+          "meta": "预印本，未经同行评审",
+          "sector": "AI infra",
+          "sourceDate": "2026-12-19",
+          "sourceName": "arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2612.32668v1",
+          "title": "SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity"
+        },
+        {
+          "body": "Yale等：116个3D实验室替换1–3条真实定律，agent须操作仪器从图像发现规律。20模型中GPT-6.3-Astra完成80.2%，最强开源仅14.7%。VC观点：AI Scientist瓶颈量化为视觉实验闭环而非知识储备，短期机会在实验环境/基准与视觉grounding工具层。",
+          "meta": "预印本，未经同行评审",
+          "sector": "AI4S",
+          "sourceDate": "2026-12-22",
+          "sourceName": "arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2612.37602v1",
+          "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation"
+        }
+      ],
+      "sectorNews": [
+        {
+          "body": "姜旭创办，10月启动研发、两个多月发布首版；此前已发布全身运动、通用导航模型LightNav-0.5及压缩版Flash。操作/导航/运动分模型路线与一脑多形并行竞争。",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-24",
+          "sourceName": "人人都是产品经理",
+          "sourceUrl": "https://www.woshipm.com/embodied/6516482.html",
+          "title": "亮源新创发布通用机器人操作基础模型LightManip-0"
+        },
+        {
+          "body": "IT桔子数据：国内具身融资额从6月峰值308.92亿元降至11月67.2亿元，老股转让报价降至上轮估值6.5–8折，银河通用王鹤称2027年为洗牌年。",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-23",
+          "sourceName": "投中网转经济观察报",
+          "sourceUrl": "https://m.chinaventure.com.cn/news/78-20261223-394597.html",
+          "title": "热钱退去，具身智能回归商业现实"
+        },
+        {
+          "body": "联邦卡特尔局12-23批准收购部分生产系统、高精密机床、IP与人员，EMAG设备用于Optimus执行器精密金属部件；价格与交割日未披露，批准不等于交割。",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-23",
+          "sourceName": "The Robot Daily",
+          "sourceUrl": "https://therobotdaily.com/tesla-emag-asset-purchase-cleared-germany-optimus",
+          "title": "德国批准Tesla收购EMAG资产，Optimus执行器供应链落子"
+        },
+        {
+          "body": "研究面向人形的AI推理/机身控制、电机控制、传感与电源管理芯片并在Atom机器人实机评估，Renesas还将在自家工厂试用人形；无订单与量产日期，属探索性合作。",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-24",
+          "sourceName": "The Robotics Media",
+          "sourceUrl": "https://theroboticsmedia.com/article/renesas-atom-humanoid-robot-chip-partnership",
+          "title": "Renesas与日本人形初创Atom签芯片合作MOU"
+        },
+        {
+          "body": "新智元12-25公众号头条，聚焦物理智能/世界模型方向中国团队进展；与本周SIMON、Thinker-RSI等harness论文同题。",
+          "sector": "具身智能",
+          "sourceDate": "2026-12-25",
+          "sourceName": "新智元（公众号）",
+          "sourceUrl": "https://mp.weixin.qq.com/s/fNU9JgEHbo-zt9XDb-yCWg",
+          "title": "GPT-Ada冲击下中国团队交出答卷，通用物理智能还有多远（公众号）"
+        },
+        {
+          "body": "12-23至25未检索到海外seed/Series A或新并购；搜索中出现的Irregular、F5/Zenity、Runlayer均为12月上中旬旧闻转载，不重复收录。圣诞假期披露停滞。",
+          "sector": "AI 网安",
+          "sourceDate": "2026-12-25",
+          "sourceName": "海外媒体检索",
+          "sourceUrl": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+          "title": "海外AI网安本窗无新早期融资"
+        },
+        {
+          "body": "甲子光年12-25公众号：视频生成竞争从模型参数转向3D资产沉淀，与VoxWM等世界模型显式3D状态路线呼应，生成式游戏的资产层开始被大厂占位。",
+          "sector": "AI gaming",
+          "sourceDate": "2026-12-25",
+          "sourceName": "甲子光年（公众号）",
+          "sourceUrl": "https://mp.weixin.qq.com/s/W0k2zlkLSUewiBJ7LljhVg",
+          "title": "视频模型密集上新，即梦为什么要做3D资产（公众号）"
+        },
+        {
+          "body": "晚点LatePost12-25公众号：高质量训练数据供给的成本结构与通过率，数据层仍是infra价值链中被低估的收费站。",
+          "sector": "AI infra",
+          "sourceDate": "2026-12-25",
+          "sourceName": "晚点LatePost（公众号）",
+          "sourceUrl": "https://mp.weixin.qq.com/s/DhZuUwezwD_4M8PkbGXQXg",
+          "title": "10万专家、8000元一条数据和12%通过率：大模型背后的数据生意（公众号）"
+        },
+        {
+          "body": "佐治亚园区10MW专用IT容量，固体氧化物燃料电池现场供电，目标2027年6月中旬投运；neocloud长约继续锁定电力与容量。",
+          "sector": "AI infra",
+          "sourceDate": "2026-12-23",
+          "sourceName": "GlobeNewswire",
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/23/3426691/12618/en/duos-technologies-signs-five-year-127-million-agreement-with-axe-compute-for-10-mw-columbus-expansion-with-on-site-fuel-cell-power.html",
+          "title": "Duos与neocloud Axe Compute签5年1.27亿美元算力容量协议"
+        },
+        {
+          "body": "国家科学AI研究中心建设，整合科研数据/算力/国产模型/专业工具，agent协助假设到论文草稿，首批为生物/药物发现；正式服务计划2027年上半年，尚无验证效率数据。",
+          "sector": "AI4S",
+          "sourceDate": "2026-12-23",
+          "sourceName": "The Quiet Listener News",
+          "sourceUrl": "https://thequietlistenernews.com/news/south-korea-science-ai-lab-research-agents-december-23-2026",
+          "title": "韩国Science AI-Lab核心功能建成，进入研究人员试用"
+        },
+        {
+          "body": "Peptide42环肽生成式设计引擎+LifeStar3自动化验证实验室（宜兴园区），公司称2026年已提名13个临床前候选物；湿实验闭环继续是AI4S的硬通货。",
+          "sector": "AI4S",
+          "sourceDate": "2026-12-23",
+          "sourceName": "IT Automation Week",
+          "sourceUrl": "https://itautomationweek.com/insilico-medicine-launches-automated-ai-lab-infrastructure-for-peptide-drug-design/",
+          "title": "Insilico推出多肽药物设计自动化AI实验室"
+        },
+        {
+          "body": "投中网12-25公众号专访：生物制造投资窗口判断，与未名拾光2亿元C轮（12-23）同属AI+生物制造升温信号。",
+          "sector": "AI4S",
+          "sourceDate": "2026-12-25",
+          "sourceName": "投中网（公众号）",
+          "sourceUrl": "https://mp.weixin.qq.com/s/9prI3sIka2AQJC4XykkGcw",
+          "title": "道彤投资孙琦：生物制造风已来，爆发窗口或在明年底（公众号）"
+        }
+      ],
+      "signal": "最值得跟进：早期钱在买控制层——网安从检测转向授权/神经元级监控（硅基守望天使轮+AGENTGUARD同周），具身从整机转向harness/验证器（SIMON、Thinker-RSI、国产Harness反超），infra早期下注外溢到量子/光计算与agent全栈；与此同时AI叙事游戏停服、具身融资额腰斩后老股打折，叙事型资产继续被收入与变现分母检验。",
+      "viewpoints": [
+        {
+          "body": "Physical Intelligence联合创始人：完美仿真+看人类视频类似只做RLHF，会刷出仿真漏洞；物理世界唯一验证器是物理现实。1年内或拼宜家家具，开放长程任务仍远；最先赚钱的或是数据中心布线等高价值确定场景；终局是统一物理智能层解耦异构硬件。",
+          "sourceDate": "2026-12-23",
+          "sourceName": "Dwarkesh Patel播客（ThinkAI整理）",
+          "sourceUrl": "https://thinkai.news/zh-CN/article/214610499557376000",
+          "title": "Sergey Levine：只靠仿真，机器人早晚撞墙"
+        },
+        {
+          "body": "面壁智能12-23愿景转AI for Lives：下一个Scaling是扩大智能能交互的真实世界，可验证反馈闭环成最稀缺基础设施；AI已自主研发AI Infra，云端向端侧迁移延续则2028端侧或现递归自我改进，但架构把控仍不如人类。",
+          "sourceDate": "2026-12-24",
+          "sourceName": "看看资讯",
+          "sourceUrl": "https://www.visionvip.cn/article/7765",
+          "title": "刘知远预判2027三大转向，端侧RSI或在2028出现"
+        },
+        {
+          "body": "智能体时代CPU成主计算引擎、是ARM主场，软银押注OpenAI与ARM协同；测算2040超级智能+具身机器人替代全球约20% GDP，中美机器人市场将割裂为两阵营，胜负取决于机器人大脑；开源权重危险，主张G20监管。",
+          "sourceDate": "2026-12-23",
+          "sourceName": "In Good Company播客（整理）",
+          "sourceUrl": "https://www.aiandbit.com/shows/1/1187.html",
+          "title": "孙正义：AI第二局主引擎从GPU转向CPU"
+        },
+        {
+          "body": "CyCraft共同创办人：AI让攻击侧出现一人公司式黑产，企业求援案件增5倍，防火墙式外围防护不足，主张先给终端穿防弹衣部署EDR；第一波攻击后还有第二三波。",
+          "sourceDate": "2026-12-24",
+          "sourceName": "数位时代BusinessNext",
+          "sourceUrl": "https://www.bnext.com.tw/article/93592/2026-cycraft-information-security",
+          "title": "吴明蔚：海啸来了，不要说你很会游泳"
+        },
+        {
+          "body": "No Priors宣称布局Nemotron/Cosmos/Groot/Alpamayo/BioNeMo五条开源模型线，除语言外四条自称已在前沿；主张开源模型做网安防御应对攻防不对称。昨日未收，补录并注明日期。",
+          "sourceDate": "2026-12-22",
+          "sourceName": "No Priors（Developers Digest报道）",
+          "sourceUrl": "https://www.developersdigest.tech/blog/nvidia-frontier-ai-model-company-nemotron-4-2026",
+          "title": "黄仁勋：英伟达要做前沿AI模型公司（12-22播客补录）"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "coverageNote": "完整合并版：已合并12-24样刊与正式版并全网补搜过去48小时（12-22至12-24）五赛道融资与新闻，国内优先；12-20/21重要项及12-14戴盟战略轮补入并注明日期，不冒充今日。公众号以白名单公开转载/搜索核实，论文放宽一周。金额为公司/媒体披露口径，债务/老股转让/里程碑单独标注。",
       "highlights": [
