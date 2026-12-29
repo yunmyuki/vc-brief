@@ -1,124 +1,336 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1c1d1f"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c1d1f'/%3E%3Ctext x='16' y='21' font-size='14' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='700'%3EVC%3C/text%3E%3C/svg%3E"><meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>VC 赛道每日简报</title>
+<meta name="description" content="五赛道 VC 每日简报：具身智能 / AI 网安 / AI gaming / AI infra / AI4S">
 <style>
-:root{--bg:#faf9f7;--surface:#fff;--text:#1a1a18;--muted:#6b6b66;--border:#e3e1db;--accent:#b42318;--chip:#f0eee8}
-@media(prefers-color-scheme:dark){:root{--bg:#141412;--surface:#1e1e1c;--text:#eceae4;--muted:#a3a099;--border:#33322e;--accent:#ff7a6e;--chip:#2a2a27}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px 60px}
-header{padding:28px 0 8px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-h1{font-size:26px;margin:0;line-height:1.3}.sub{color:var(--muted);font-size:13px;margin-top:4px}
-#archiveBtn{background:var(--text);color:var(--bg);border:0;border-radius:999px;padding:7px 16px;font-size:14px;cursor:pointer;white-space:nowrap}
-#archive{display:none;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px;margin:8px 0}
-#archive button{display:block;width:100%;text-align:left;background:none;border:0;color:var(--text);padding:8px;font-size:15px;cursor:pointer}
-nav.tabs{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:10px 0;border-bottom:1px solid var(--border);scrollbar-width:none}
-nav.tabs a{flex:none;padding:6px 16px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);text-decoration:none;font-size:14px}
-nav.tabs a.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
-.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 0 4px;font-size:13px;color:var(--muted)}
-.filters button{padding:4px 12px;border-radius:999px;border:1px solid var(--border);background:var(--chip);color:var(--text);cursor:pointer;font-size:13px}
-.filters button.on{background:var(--text);color:var(--bg)}
-.tools{display:flex;gap:8px;padding:8px 0}
-.tools button{padding:5px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer}
-section{margin-top:26px;scroll-margin-top:64px}
-.sec-head{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--text);padding-bottom:6px}
-h2{font-size:22px;margin:0;color:#8f1d12;font-weight:800;letter-spacing:.02em;border-left:5px solid #8f1d12;padding-left:10px}.sec-head button{background:none;border:0;color:var(--muted);cursor:pointer;font-size:13px}
-.card{padding:18px 2px 16px;margin:0;border-bottom:1px solid var(--border)}
-.group .card:last-child{border-bottom:0}
-.fin-tags{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:2px 0 8px}
-.card h3{font-size:17px;font-weight:700;margin:0 0 6px;line-height:1.5}
-.tag{display:inline-block;font-size:12px;border:1px solid var(--border);padding:1px 8px;margin-right:6px;color:var(--muted)}
-.tag-round{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;line-height:1.6;vertical-align:middle}
-.tag-amount{display:inline-block;font-size:16px;font-weight:800;color:var(--accent);text-align:right;line-height:1.5;vertical-align:middle}
-.tag-round{background:var(--text);color:var(--bg);border:1px solid var(--text)}
-.meta{font-size:13px;color:var(--muted);margin:4px 0}
-.body{margin:6px 0}.detail{margin:6px 0}.detail b{color:var(--accent)}.investors b{color:var(--accent);font-weight:700}
-.src{font-size:13px;color:var(--accent);margin-top:8px}.src a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;word-break:break-all}
-.more{background:none;border:0;color:var(--accent);cursor:pointer;padding:0;font-size:14px}
-.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.signal{border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:16px 0}
-.empty{color:var(--muted);padding:12px 0}.note{color:var(--muted);font-size:13px}
-.group-head{display:flex;align-items:baseline;gap:8px;margin:24px 0 0;padding:0 2px 6px;border-bottom:1px solid var(--border)}
-.group-head h3{font-size:17px;font-weight:700;margin:0}.group-head h3:before{content:'■ ';color:var(--accent);font-size:11px}.group-head .cnt{color:var(--muted);font-size:13px}
-.group-head .bar{flex:1}
-</style></head><body><div class="wrap">
-<header><div><h1>VC 赛道每日简报</h1><div class="sub" id="dateLine">加载中…</div></div>
-<button id="archiveBtn">往期</button></header>
-<div id="archive"></div>
-<nav class="tabs" id="tabs"></nav>
-<div class="filters" id="filters"><span>筛选</span></div>
-<div class="tools"><button id="expandAll">展开全部</button><button id="collapseAll">收起全部</button></div>
-<main id="main"></main>
-</div>
-<script>
-const SECTIONS=[['highlights','要点'],['sectorNews','时事'],['financing','融资'],['papers','论文'],['viewpoints','观点'],['signal','信号']];
-const SECTORS=['全部','具身智能','AI 网安','AI gaming','AI infra','AI4S'];
-let issues=[],cur=0,filter='全部';
-const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function card(it,sec){
- let h=`<article class="card" data-sector="${esc(it.sector||'')}"><h3>${esc(it.title)}</h3>`;
- if(sec==='financing'){
-   h+='<div class="fin-tags"><span>'+(it.round?`<span class="tag-round">${esc(it.round)}</span>`:'')+'</span>'+(it.amount?`<span class="tag-amount">${esc(it.amount)}</span>`:'')+'</div>';
- }else if(it.sector)h+=`<span class="tag">${esc(it.sector)}</span>`;
- if(it.institution)h+=`<span class="tag">${esc(it.institution)}</span>`;
- if(it.meta)h+=`<span class="tag">${esc(it.meta)}</span>`;
- const bodyText=it.body||'';
- const investorsText=sec==='financing'&&it.investors?it.investors:'';
- const detailText=sec==='financing'?'':(it.detail||'');
- const long=(bodyText.length+investorsText.length+detailText.length)>260;
- h+=`<div class="longtext${long?' clamp':''}">`;
- if(bodyText)h+=`<p class="body">${esc(bodyText)}</p>`;
- if(investorsText)h+=`<p class="body investors"><b>投资方：</b>${esc(investorsText)}</p>`;
- if(detailText)h+=`<p class="detail"><b>${esc(it.detailLabel||'详情')}：</b>${esc(detailText)}</p>`;
- h+='</div>';
- if(long)h+=`<button class="more" onclick="toggleLong(this)">展开全文</button>`;
- if(it.sourceUrl||it.sourceName)h+=`<div class="src">${esc(it.sourceName||'')} ${esc(it.sourceDate||'')} ${it.sourceUrl?`<a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener">原文</a>`:''}</div>`;
- return h+'</article>';
+:root{
+ --bg:#fff;--panel:#fafafb;--panel2:#f2f4f7;--text:#1c1d1f;--body:#2e3238;--muted:#475467;--faint:#6f7988;
+ --hair:#e4e7ec;--hair2:#cad0d9;--accent:#d90d15;--chip:#202124;--chiptext:#fff;
+ --serif:"Noto Serif SC","Songti SC","STSong",Georgia,"SimSun",serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft YaHei",Arial,sans-serif;
+ --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
 }
-function toggleLong(b){const d=b.previousElementSibling;const c=d.classList.toggle('clamp');b.textContent=c?'展开全文':'收起';}
+@media(prefers-color-scheme:dark){:root{--bg:#101010;--panel:#1a1a19;--panel2:#222220;--text:#f2f1ec;--body:#d8d6cf;--muted:#a5a29a;--faint:#b8b5ad;--hair:#2b2b29;--hair2:#3d3d3a;--accent:#ff454d;--chip:#f2f1ec;--chiptext:#111}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--body);font:400 14px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+button{font-family:var(--sans);cursor:pointer;color:inherit}
+a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
+.wrap{max-width:920px;margin:0 auto;padding:0 16px 64px}
+
+/* ── 刊头：一行 ─────────────────────────────── */
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--text)}
+.mast{display:flex;align-items:center;gap:10px;min-height:48px;padding:2px 0}
+.mast h1{font:700 20px/1.1 var(--serif);margin:0;letter-spacing:.02em;white-space:nowrap}
+.mast h1 .en{font:600 11px var(--sans);letter-spacing:.14em;color:var(--faint);vertical-align:2px;margin-left:6px}
+.mast .date{font:500 12.5px var(--sans);color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.mast .stats{margin-left:auto;font:500 12px var(--mono);color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.mast .stats b{color:var(--text);font-weight:700}
+.mast .stats .early b{color:var(--accent)}
+#archiveBtn{flex:none;min-height:40px;padding:0 4px 0 10px;background:none;border:0;font-size:13px;font-weight:600;color:var(--text);white-space:nowrap}
+#archive{display:none;padding:6px 0 12px;border-top:1px solid var(--hair)}
+#archive.open{display:block}
+#archive .alabel{font-size:11px;letter-spacing:.14em;color:var(--faint);text-transform:uppercase;margin:4px 0 6px}
+#archive button{position:relative;height:32px;padding:0 12px;margin:0 6px 8px 0;background:var(--panel);border:1px solid var(--hair);border-radius:7px;font-size:13px;font-variant-numeric:tabular-nums}
+#archive button.cur{background:var(--chip);color:var(--chiptext);border-color:var(--chip);font-weight:700}
+
+/* ── 过滤 + 章节导航（粘性工具栏） ───────────── */
+.toolbar{position:sticky;top:48px;z-index:29;background:var(--bg);border-bottom:1px solid var(--hair);margin:0 -16px;padding:0 16px}
+.frow{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:7px 0 4px}
+.frow::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}
+.frow button{position:relative;flex:none;height:28px;padding:0 10px;border:1px solid var(--hair);border-radius:7px;background:var(--panel);color:var(--muted);font-size:13px;line-height:1;display:inline-flex;align-items:center}
+.frow button::after{content:'';position:absolute;inset:-8px 0}
+.frow button.on{background:var(--chip);color:var(--chiptext);border-color:var(--chip);font-weight:700}
+.frow .sep{flex:none;width:1px;height:22px;background:var(--hair2);margin:0 2px}
+#earlyBtn{border-color:var(--accent);color:var(--accent);font-weight:600}
+#earlyBtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.frow .spacer{flex:1 0 8px}
+.frow .tool{border:0;background:none;padding:0 4px;color:var(--muted);font-size:13px;font-weight:600;height:28px}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs a{flex:none;display:inline-flex;align-items:center;gap:5px;min-height:40px;padding:4px 10px 4px 2px;margin-right:8px;color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;border-bottom:2px solid transparent}
+.tabs a .n{font:500 11px var(--mono);color:var(--faint);font-variant-numeric:tabular-nums}
+.tabs a.on{color:var(--text);border-bottom-color:var(--accent)}
+.tabs a.on .n{color:var(--muted)}
+
+/* ── 总览数字 ───────────────────────────────── */
+.overview{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);margin-top:8px}
+.ov{padding:8px 12px 8px;text-decoration:none;color:var(--text);min-height:56px}
+.ov+.ov{border-left:1px solid var(--hair)}
+.ov .num{font:600 20px/1.1 var(--mono);color:var(--text);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.ov .lab{font-size:12px;color:var(--muted);margin-top:2px;letter-spacing:.02em;white-space:nowrap}
+.ov.hot .num{color:var(--accent)}
+.ov:active{background:var(--panel)}
+.coverage{border-top:1px solid var(--hair);margin-top:36px}
+.coverage summary{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;list-style:none}
+.coverage summary::-webkit-details-marker{display:none}
+.coverage summary:after{content:"展开";margin-left:auto;color:var(--muted);font-size:12px}
+.coverage[open] summary:after{content:"收起"}
+.coverage p{margin:0 0 14px;font-size:13px;line-height:1.65;color:var(--body)}
+
+/* ── 章节 ───────────────────────────────────── */
+section{scroll-margin-top:142px;margin-top:24px}
+main section:first-child{margin-top:16px}
+.sec-head{display:flex;align-items:baseline;gap:8px;border-bottom:1px solid var(--text);padding-bottom:6px}
+.sec-head h2{font:600 16px/1.2 var(--sans);margin:0;letter-spacing:.02em;color:var(--text)}
+.sec-head .cnt{font:500 12px var(--mono);color:var(--faint);font-variant-numeric:tabular-nums}
+.sec-head .en{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.sec-head .sec-toggle{margin-left:auto;background:none;border:0;min-height:36px;padding:4px 0 4px 12px;font-size:13px;font-weight:600;color:var(--muted)}
+.group-head{display:flex;align-items:baseline;gap:8px;margin:16px 0 0;padding-bottom:4px;border-bottom:1px solid var(--hair)}
+.group-head h3{font-size:12px;font-weight:700;letter-spacing:.12em;margin:0;text-transform:uppercase}
+.group-head .cnt{font:500 11px var(--mono);color:var(--faint)}
+.empty{padding:16px 0;color:var(--muted);font-size:14px;border-bottom:1px solid var(--hair)}
+
+/* ── 通用行 ─────────────────────────────────── */
+.row{border-bottom:1px solid var(--hair);padding:12px 0 10px}
+.row h3{margin:0;font-size:15px;color:var(--text);line-height:1.4;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:3px 10px;margin-top:4px;font-size:12px;color:var(--faint);line-height:1.45}
+.meta .sector{color:var(--muted);font-weight:600}
+.meta a{font-weight:600;text-decoration:none;padding:2px 0}
+.body{margin:5px 0 0;color:var(--body);font-size:14px;line-height:1.55}
+.detail{margin:8px 0 0;color:var(--body);font-size:14px;line-height:1.6;border-left:2px solid var(--hair);padding-left:10px}
+.detail b{color:var(--text)}
+.clamp2,.clamp3{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+.clamp2{-webkit-line-clamp:2}.clamp3{-webkit-line-clamp:3}
+.row.open .clamp2,.row.open .clamp3{display:block;-webkit-line-clamp:unset;overflow:visible}
+.fold{display:none}
+.row.open .fold{display:block}
+.rowfoot{display:flex;align-items:center;gap:10px}.rowfoot .meta{flex:1;min-width:0;margin-top:0}.rowfoot .more{margin-left:auto;flex:none}
+.more{position:relative;display:inline-flex;align-items:center;gap:4px;height:32px;margin-top:2px;padding:0 8px 0 0;background:none;border:0;font-size:13px;font-weight:600;color:var(--text)}
+.more::after{content:'';position:absolute;inset:-6px 0}
+.more .chev{transition:transform .18s;font-size:11px}
+.row.open .more .chev{transform:rotate(180deg)}
+
+/* ── 要点：大字紧凑 ─────────────────────────── */
+.hl{border-bottom:1px solid var(--hair);padding:10px 0 6px}
+.hl h3{font:700 16px/1.4 var(--serif);color:var(--text);margin:0;letter-spacing:.01em}
+.hl .body{font-size:14px;margin-top:5px}
+
+/* ── 融资：字段对齐紧凑行 ───────────────────── */
+.fin{padding:11px 0 9px;border-bottom:1px solid var(--hair)}
+.fin-main{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:start}
+.fin h3{margin:0;font-size:15px;color:var(--text);line-height:1.4;font-weight:600}
+.fin .amount{text-align:right;font-size:16px;font-weight:700;color:var(--accent);line-height:1.3;font-variant-numeric:tabular-nums;white-space:nowrap;padding-top:1px}
+.fin .amount.na{color:var(--faint);font-size:13px;font-weight:600}
+.fin .fields{display:flex;flex-wrap:wrap;align-items:center;gap:5px 8px;margin-top:6px}
+.round{display:inline-block;padding:2px 6px;border-radius:5px;font-size:11px;font-weight:600;line-height:1.45;background:var(--panel2);color:var(--muted);white-space:nowrap}
+.round.early{background:var(--chip);border-color:var(--chip);color:var(--chiptext)}
+.sectag{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.03em}
+.fin .investors{margin:6px 0 0;font-size:13px;line-height:1.5;color:var(--body);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.fin .investors b{color:var(--muted);font-weight:600}
+.fin.open .investors{display:block;-webkit-line-clamp:unset;overflow:visible}
+.fin .more{margin-top:0}
+@media(min-width:720px){
+ .fin-main{grid-template-columns:1fr 150px}
+ .hl h3{font-size:20px}
+ .wrap{padding:0 24px 72px}
+ .toolbar{margin:0 -24px;padding:0 24px}
+}
+
+/* ── 信号 ───────────────────────────────────── */
+.signal{margin-top:12px;border-left:2px solid var(--accent);background:var(--panel);padding:12px 14px;font-size:14px;line-height:1.6;border-bottom:0}
+.signal .clamp3{-webkit-line-clamp:4}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--hair);font-size:12px;color:var(--faint);line-height:1.7}
+@media(max-width:420px){
+ .mast h1{font-size:16px}.mast h1 .en{display:none}
+ .mast .stats{font-size:11px}
+ .ov .num{font-size:20px}.ov{padding:9px 11px 8px}
+ .fin .amount{font-size:15px}
+}
+
+/* impeccable audit fix 2026-12-28: UI only */
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button,a,summary,input,select{}
+.frow button,.pill,.act,.exportbtn,#archive button,.more{}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* design-system P0-P2 */
+:root{--r-tag:5px;--r-ctl:7px;--r-card:9px;--shadow:0 8px 24px rgba(16,24,40,.12)}
+button,a,summary{transition:background-color .14s,color .14s,border-color .14s}
+@media(hover:hover){button:hover{background:var(--panel2)}a:hover{color:var(--accent)} .row:hover,.fin:hover,.person:hover{background:var(--panel)}}
+button:active{transform:translateY(0)}button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body><div class="wrap">
+
+<div class="topbar">
+ <header class="mast">
+  <h1>VC 简报<span class="en">DAILY</span></h1>
+  <span class="date" id="dateLine">加载中…</span>
+  <span class="stats" id="mastStats"></span>
+  <button id="archiveBtn" aria-expanded="false">往期</button>
+ </header>
+ <div id="archive"><div class="alabel">历史期次</div><div id="archiveList"></div></div>
+</div>
+
+<div class="toolbar">
+ <div class="frow" id="filters" role="group" aria-label="赛道筛选"></div>
+ <nav class="tabs" id="tabs" aria-label="章节导航"></nav>
+</div>
+
+<div class="overview" id="overview"></div>
+<main id="main"><p class="empty">加载中…</p></main>
+<div id="coverageWrap"></div>
+<footer>五赛道：具身智能 · AI 网安 · AI gaming · AI infra · AI4S<br>金额为公司 / 媒体披露口径；「只看早期」= 种子 / 天使 / 天使+ / Pre-A / Pre-A+（含 Seed）。</footer>
+</div>
+
+<script>
+const SECTIONS=[['highlights','要点','Highlights'],['financing','融资','Financing'],['sectorNews','时事','Sector News'],['papers','论文','Papers'],['viewpoints','观点','Viewpoints'],['signal','信号','Signal']];
+const SECTORS=['全部','具身智能','AI 网安','AI gaming','AI infra','AI4S'];
+let issues=[],cur=0,filter='全部',earlyOnly=false;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const isEarly=it=>/种子|天使|pre[-\s]?a\+?|seed/i.test(it.round||'');
+const noAmount=a=>!a||/未披露|未公布/.test(a);
+
+function srcMeta(it,showSector){
+ const parts=[];
+ if(showSector&&it.sector)parts.push(`<span class="sector">${esc(it.sector)}</span>`);
+ if(it.institution)parts.push(`<span>${esc(it.institution)}</span>`);
+ if(it.meta)parts.push(`<span>${esc(it.meta)}</span>`);
+ if(it.sourceName||it.sourceDate)parts.push(`<span>${esc(it.sourceName||'')} ${esc(it.sourceDate||'')}</span>`);
+ if(it.sourceUrl)parts.push(`<a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener">原文 ↗</a>`);
+ return parts.length?`<div class="meta">${parts.join('')}</div>`:'';
+}
+function moreBtn(label){return `<button class="more" aria-expanded="false" onclick="toggleRow(this)"><span>${label||'展开'}</span><span class="chev">▾</span></button>`;}
+
+function highlightRow(it){
+ const long=(it.body||'').length>110;
+ return `<article class="row hl"><div>
+  <h3>${esc(it.title)}</h3>
+  ${it.body?`<p class="body${long?' clamp2':''}">${esc(it.body)}</p>`:''}
+  <div class="rowfoot">${srcMeta(it,true)}${long?moreBtn('展开要点'):''}</div>
+ </div></article>`;
+}
+
+function financingRow(it){
+ const early=isEarly(it);
+ const hasFold=!!(it.body||it.detail);
+ return `<article class="row fin">
+  <div class="fin-main">
+   <h3>${esc(it.title)}</h3>
+   <div class="amount${noAmount(it.amount)?' na':''}">${esc(it.amount||'未披露')}</div>
+  </div>
+  <div class="fields">
+   ${it.round?`<span class="round${early?' early':''}">${esc(it.round)}</span>`:''}
+   ${it.sector?`<span class="sectag">${esc(it.sector)}</span>`:''}
+   ${it.sourceDate?`<span class="sectag">${esc(it.sourceDate)}</span>`:''}
+  </div>
+  ${it.investors?`<p class="investors"><b>投资方</b> ${esc(it.investors)}</p>`:''}
+  ${hasFold?`<div class="fold">
+    ${it.body?`<p class="body">${esc(it.body)}</p>`:''}
+    ${it.detail?`<p class="detail"><b>${esc(it.detailLabel||'详情')}：</b>${esc(it.detail)}</p>`:''}
+    ${srcMeta(it,false)}
+   </div>${moreBtn('详情')}`:srcMeta(it,false)}
+ </article>`;
+}
+
+function standardRow(it,sec){
+ const body=it.body||'';
+ const clampCls=sec==='papers'?' clamp3':' clamp2';
+ const long=body.length>(sec==='papers'?170:120)||!!it.detail;
+ return `<article class="row">
+  <h3>${esc(it.title)}</h3>
+  ${srcMeta(it,true)}
+  ${body?`<p class="body${long?clampCls:''}">${esc(body)}</p>`:''}
+  ${it.detail?`<div class="fold"><p class="detail"><b>${esc(it.detailLabel||'详情')}：</b>${esc(it.detail)}</p></div>`:''}
+  ${long?`<div class="rowfoot">${moreBtn(sec==='papers'?'展开摘要与观点':'展开')}</div>`:''}
+ </article>`;
+}
+
+function toggleRow(b){
+ const row=b.closest('.row');const open=row.classList.toggle('open');
+ b.setAttribute('aria-expanded',open);
+ b.querySelector('span').textContent=open?'收起':(b.dataset.label||'展开');
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.more');if(b&&!b.dataset.label)b.dataset.label=b.querySelector('span').textContent;},true);
+
+function itemsFor(issue,key){
+ let items=(issue[key]||[]).filter(it=>filter==='全部'||!it.sector||it.sector===filter);
+ if(key==='financing'&&earlyOnly)items=items.filter(isEarly);
+ return items;
+}
+
 function render(){
  const issue=issues[cur];if(!issue)return;
- document.getElementById('dateLine').textContent=issue.date+' · 五赛道：具身 / AI 网安 / AI gaming / AI infra / AI4S';
- let h=issue.coverageNote?`<p class="note">${esc(issue.coverageNote)}</p>`:'';
- for(const [key,label] of SECTIONS){
-  h+=`<section id="sec-${key}"><div class="sec-head"><h2>${label}</h2><button onclick="toggleSec(this)">收起</button></div><div class="sec-body">`;
-  if(key==='signal'){h+=issue.signal?`<div class="signal">${esc(issue.signal)}</div>`:'<div class="empty">暂无</div>';}
-  else{
-   let items=(issue[key]||[]).filter(it=>filter==='全部'||!it.sector||it.sector===filter);
-   if(!items.length)h+='<div class="empty">本赛道今日无条目</div>';
-   else{
-    const order=SECTORS.slice(1);
-    const groups={};items.forEach(it=>{const s=it.sector||'综合观点';(groups[s]=groups[s]||[]).push(it);});
-    const keys=[...order.filter(s=>groups[s]),...Object.keys(groups).filter(s=>!order.includes(s))];
-    // 时事/融资/要点/论文按赛道分组；观点无赛道时归入综合观点组
-    for(const s of keys){
-     h+=`<div class="group" data-group="${esc(s)}"><div class="group-head"><h3>${esc(s)}</h3><span class="cnt">${groups[s].length} 条</span></div>`;
-     h+=groups[s].map(it=>card(it,key)).join('')+'</div>';
-    }
+ const d=new Date(issue.date+'T00:00:00Z');
+ const wk=['周日','周一','周二','周三','周四','周五','周六'][d.getUTCDay()];
+ document.getElementById('dateLine').textContent=`${issue.date} ${wk}`;
+ const fin=issue.financing||[],earlyN=fin.filter(isEarly).length,hlN=(issue.highlights||[]).length;
+ document.getElementById('mastStats').innerHTML=`要点 <b>${hlN}</b> · 融资 <b>${fin.length}</b> · <span class="early">早期 <b>${earlyN}</b></span>`;
+ document.getElementById('overview').innerHTML=
+  `<a class="ov" href="#sec-highlights"><div class="num">${hlN}</div><div class="lab">今日要点</div></a>
+   <a class="ov" href="#sec-financing"><div class="num">${fin.length}</div><div class="lab">融资披露</div></a>
+   <a class="ov hot" href="#sec-financing"><div class="num">${earlyN}</div><div class="lab">早期轮次</div></a>`;
+ document.getElementById('coverageWrap').innerHTML=issue.coverageNote
+  ?`<details class="coverage"><summary>信源覆盖说明</summary><p>${esc(issue.coverageNote)}</p></details>`:'';
+ document.getElementById('tabs').innerHTML=SECTIONS.map(([k,l])=>{
+   const n=k==='signal'?'':itemsFor(issue,k).length;
+   return `<a href="#sec-${k}" data-k="${k}">${l}${n!==''?`<span class="n">${n}</span>`:''}</a>`;
+ }).join('');
+
+ let h='';
+ for(const [key,label,en] of SECTIONS){
+  const items=key==='signal'?[]:itemsFor(issue,key);
+  h+=`<section id="sec-${key}"><div class="sec-head"><h2>${label}</h2>${key!=='signal'?`<span class="cnt">${items.length}</span>`:''}<span class="en">${en}</span><button class="sec-toggle" onclick="toggleSec(this)">收起</button></div><div class="sec-body">`;
+  if(key==='signal'){
+   h+=issue.signal?`<div class="row signal"><p class="body clamp3" style="margin:0;font-size:15px">${esc(issue.signal)}</p>${moreBtn('展开信号')}</div>`:'<div class="empty">暂无</div>';
+  }else if(!items.length){
+   h+=`<div class="empty">${key==='financing'&&earlyOnly?'当前筛选下无早期轮次（种子 / 天使 / Pre-A）':'本赛道今日无条目'}</div>`;
+  }else if(key==='highlights'){
+   h+=items.map(highlightRow).join('');
+  }else{
+   const order=SECTORS.slice(1),groups={};
+   items.forEach(it=>{const s=it.sector||'综合观点';(groups[s]=groups[s]||[]).push(it);});
+   const keys=[...order.filter(s=>groups[s]),...Object.keys(groups).filter(s=>!order.includes(s))];
+   for(const s of keys){
+    h+=`<div class="group"><div class="group-head"><h3>${esc(s)}</h3><span class="cnt">${groups[s].length} 条</span></div>`;
+    h+=groups[s].map(it=>key==='financing'?financingRow(it):standardRow(it,key)).join('')+'</div>';
    }
   }
   h+='</div></section>';
  }
- document.getElementById('main').innerHTML=h;spy();
+ document.getElementById('main').innerHTML=h;
+ document.querySelectorAll('#archiveList button').forEach((b,i)=>b.classList.toggle('cur',i===cur));
+ spy();
 }
 function toggleSec(b){const body=b.parentElement.nextElementSibling;const hide=body.style.display!=='none';body.style.display=hide?'none':'';b.textContent=hide?'展开':'收起';}
-document.getElementById('expandAll').onclick=()=>{document.querySelectorAll('.sec-body').forEach(e=>e.style.display='');document.querySelectorAll('.sec-head button').forEach(b=>b.textContent='收起');document.querySelectorAll('.longtext').forEach(e=>e.classList.remove('clamp'));document.querySelectorAll('.more').forEach(b=>b.textContent='收起');};
-document.getElementById('collapseAll').onclick=()=>{document.querySelectorAll('.sec-body').forEach(e=>e.style.display='none');document.querySelectorAll('.sec-head button').forEach(b=>b.textContent='展开');};
-const tabs=document.getElementById('tabs');
-tabs.innerHTML=SECTIONS.map(([k,l])=>`<a href="#sec-${k}" data-k="${k}">${l}</a>`).join('');
+
+/* 过滤栏：赛道 + 只看早期 + 展开/收起全部 */
 const filters=document.getElementById('filters');
-SECTORS.forEach(s=>{const b=document.createElement('button');b.textContent=s;if(s==='全部')b.className='on';b.onclick=()=>{filter=s;filters.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));render();window.scrollTo({top:0});};filters.appendChild(b);});
+SECTORS.forEach(s=>{
+ const b=document.createElement('button');b.textContent=s;b.dataset.sector=s;
+ if(s==='全部')b.className='on';
+ b.onclick=()=>{filter=s;filters.querySelectorAll('[data-sector]').forEach(x=>x.classList.toggle('on',x===b));render();};
+ filters.appendChild(b);
+});
+const sep=document.createElement('span');sep.className='sep';filters.appendChild(sep);
+const earlyBtn=document.createElement('button');earlyBtn.id='earlyBtn';earlyBtn.textContent='只看早期';
+earlyBtn.setAttribute('aria-pressed','false');
+earlyBtn.onclick=()=>{earlyOnly=!earlyOnly;earlyBtn.classList.toggle('on',earlyOnly);earlyBtn.setAttribute('aria-pressed',earlyOnly);render();if(earlyOnly)document.getElementById('sec-financing')?.scrollIntoView({behavior:'smooth'});};
+filters.appendChild(earlyBtn);
+const spacer=document.createElement('span');spacer.className='spacer';filters.appendChild(spacer);
+const expBtn=document.createElement('button');expBtn.className='tool';expBtn.textContent='展开全部';
+expBtn.onclick=()=>{document.querySelectorAll('.sec-body').forEach(e=>e.style.display='');document.querySelectorAll('.sec-toggle').forEach(b=>b.textContent='收起');document.querySelectorAll('.row').forEach(r=>r.classList.add('open'));document.querySelectorAll('.more').forEach(b=>{b.setAttribute('aria-expanded','true');b.querySelector('span').textContent='收起';});};
+const colBtn=document.createElement('button');colBtn.className='tool';colBtn.textContent='收起全部';
+colBtn.onclick=()=>{document.querySelectorAll('.row.open').forEach(r=>r.classList.remove('open'));document.querySelectorAll('.more').forEach(b=>{b.setAttribute('aria-expanded','false');b.querySelector('span').textContent=b.dataset.label||'展开';});};
+filters.appendChild(expBtn);filters.appendChild(colBtn);
+
+let observer;
 function spy(){
- const links=[...tabs.querySelectorAll('a')];
- const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.dataset.k===e.target.id.slice(4)));});},{rootMargin:'-70px 0px -70% 0px'});
- document.querySelectorAll('section').forEach(s=>obs.observe(s));
+ if(observer)observer.disconnect();
+ const links=[...document.querySelectorAll('#tabs a')];
+ observer=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.dataset.k===e.target.id.slice(4)));});},{rootMargin:'-160px 0px -70% 0px'});
+ document.querySelectorAll('main section').forEach(s=>observer.observe(s));
 }
+
 fetch('data.json').then(r=>r.json()).then(d=>{
  issues=d.issues||[];
- const arch=document.getElementById('archive');
- arch.innerHTML=issues.map((i,idx)=>`<button data-i="${idx}">${esc(i.date)}</button>`).join('')||'<div class="empty">暂无往期</div>';
- arch.querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;arch.style.display='none';render();window.scrollTo({top:0});});
- document.getElementById('archiveBtn').onclick=()=>{arch.style.display=arch.style.display==='block'?'none':'block';};
+ const list=document.getElementById('archiveList');
+ list.innerHTML=issues.map((i,idx)=>`<button data-i="${idx}">${esc(i.date)}</button>`).join('')||'<span class="empty">暂无往期</span>';
+ const arch=document.getElementById('archive'),btn=document.getElementById('archiveBtn');
+ list.querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;arch.classList.remove('open');btn.setAttribute('aria-expanded','false');render();window.scrollTo({top:0});});
+ btn.onclick=()=>{const open=arch.classList.toggle('open');btn.setAttribute('aria-expanded',open);};
  render();
 }).catch(e=>{document.getElementById('main').innerHTML='<p class="empty">数据加载失败：'+esc(e.message)+'</p>';});
 </script></body></html>
